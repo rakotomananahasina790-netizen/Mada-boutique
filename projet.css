@@ -1,0 +1,57 @@
+h1{
+    color: navy;
+    text-align: centered;
+    font-family: Times New roman;
+}
+button{
+    margin: 9px;
+}
+h2{
+    text-align:center;
+    color: lime;
+}
+button{
+button-align:left;
+    color: red;
+    background-color: silver;
+    border-radius: 5px;
+    border-style: serial;
+}
+body{
+    background: IndianRed;
+    font-size:px;
+}
+img{
+    margin: 20px;
+    border-radius: 200px;
+    border-style:hidden; mm
+}
+fieldset{
+  background: lime;
+  border-style:dashed;
+  border-radius: 12px;
+  border-
+    }
+    hr{border-style: hidden;}
+  #anim {
+    animation: animation_name 5s infinite;
+  }
+  
+  @-webkit-keyframes animation_name {
+    from {
+      border: 1px solid lime;
+    }
+    to {
+      border: 10px dotted yellow;
+    }
+  }
+  
+  @keyframes animation_name {
+    from {
+      border: 1px solid green;
+    }
+    to {
+      border: 10px dotted white;
+    }
+  }
+  .footer{background-color:red: ;}
