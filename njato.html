@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Basket Store</title>
+    <style>
+        body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #000;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #e60000;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+.products {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.product {
+    background-color: white;
+    width: 250px;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.product h3 {
+    margin: 10px 0;
+}
+
+.product p {
+    color: #666;
+}
+
+.reservation {
+    background-color: white;
+    padding: 20px;
+    max-width: 500px;
+    margin: 30px auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.reservation label {
+    display: block;
+    margin-top: 10px;
+}
+
+.reservation input,
+.reservation select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.reservation button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background-color: #e60000;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.reservation button:hover {
+    background-color: #c40000;
+}
+
+footer {
+    background-color: #000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏀 BASKET STORE</h1>
+    <p>Chaussures • Maillots • Accessoires de Basket</p>
+</header>
+
+<nav>
+    <a href="#produits">Produits</a>
+    <a href="#accessoires">Accessoires</a>
+    <a href="#reservation">Réservation</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="produits">
+    <h2>Nos Produits</h2>
+
+    <div class="products">
+        <div class="product">
+            <img src="jordan.jpg" alt="Air Jordan">
+            <h3>Air Jordan</h3>
+            <p>Chaussures de basket professionnelles</p>
+            <strong>180 €</strong>
+        </div>
+
+        <div class="product">
+            <img src="maillot.jpg" 
+           alt="Maillot NBA">
+            <h3>Maillot NBA</h3>
+            <p>Maillots officiels</p>
+            <strong>70 €</strong>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="accessoires">
+    <h2>Accessoires</h2>
+
+    <div class="products">
+        <div class="product">
+            <img src="ballon.jpg" alt="Ballon de basket">
+            <h3>Ballon de basket</h3>
+            <p>Ballon officiel pour entraînement</p>
+            <strong>25 €</strong>
+        </div>
+
+        <div class="product">
+            <img src="sac.jpg" alt="sarc de sport">
+            <h3>Sac de sport</h3>
+            <p>Sac pour transporter tes affaires</p>
+            <strong>40 €</strong>
+        </div>
+
+        <div class="product">
+            <img 
+            src="jordan.jpg" 
+             alt="Chaussettes sport">
+            <h3>Chaussettes sport</h3>
+            <p>Confortables pour le basket</p>
+            <strong>10 €</strong>
+        </div>
+
+        <div class="product">
+            <img src="Ff.jpg" 
+            alt="Gourde">
+            <h3>Gourde</h3>
+            <p>Pour rester hydraté</p>
+            <strong>12 €</strong>
+        </div>
+    </div>
+</div>
+
+<div class="reservation" id="reservation">
+    <h2>Réservation en ligne</h2>
+
+    <form>
+        <label>Nom</label>
+        <input type="text" placeholder="Votre nom">
+
+        <label>Email</label>
+        <input type="email" placeholder="Votre email">
+
+        <label>Produit</label>
+        <select>
+            <option>Air Jordan</option>
+            <option>Maillot NBA</option>
+            <option>Ballon de basket</option>
+            <option>Sac de sport</option>
+            <option>Chaussettes</option> q6
+            <option>Gourde</option>
+        </select>
+
+        <label>Quantité</label>
+        <input type="number" min="1" value="1">
+
+        <button type="submit">Réserver</button>
+    </form>
+</div>
+
+<footer id="contact">
+    <p>📍 Boutique Basket Store</p>
+    <p>📞 0347850361</p>
+    <p>© 2026 Basket Store</p>
+</footer>
+
+</body>
+</html>

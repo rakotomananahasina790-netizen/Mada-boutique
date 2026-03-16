@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calculatrice</title>
+
+<style>
+body {
+text-align: center;
+font-family: Arial;
+}
+
+input {
+width: 200px;
+height: 40px;
+font-size: 20px;
+text-align: right;
+}
+
+button {
+width: 50px;
+height: 50px;
+font-size: 20px;
+margin: 3px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Calculatrice</h2>
+
+<input type="text" id="ecran">
+
+<br><br>
+
+<button onclick="ajout('7')">7</button>
+<button onclick="ajout('8')">8</button>
+<button onclick="ajout('9')">9</button>
+<button onclick="ajout('/')">÷</button>
+
+<br>
+
+<button onclick="ajout('4')">4</button>
+<button onclick="ajout('5')">5</button>
+<button onclick="ajout('6')">6</button>
+<button onclick="ajout('*')">×</button>
+
+<br>
+
+<button onclick="ajout('1')">1</button>
+<button onclick="ajout('2')">2</button>
+<button onclick="ajout('3')">3</button>
+<button onclick="ajout('-')">-</button>
+
+<br>
+
+<button onclick="ajout('0')">0</button>
+<button onclick="effacer()">C</button>
+<button onclick="valiny()">=</button>
+<button onclick="ajout('+')">+</button>
+
+<script>
+
+function ajout(chiffre){
+document.getElementById("ecran").value += chiffre;
+}
+
+function effacer(){
+document.getElementById("ecran").value = "";
+}
+
+function valiny(){
+var x = document.getElementById("ecran").value;
+document.getElementById("ecran").value = eval(x);
+}
+
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculatrice</title>
+
+<style>
+body{
+text-align:center;
+font-family:Arial;
+margin-top:40px;
+}
+
+input{
+width:220px;
+height:50px;
+font-size:22px;
+text-align:right;
+margin-bottom:10px;
+}
+
+button{
+width:55px;
+height:55px;
+font-size:20px;
+margin:3px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Calculatrice</h2>
+
+<input type="text" id="ecran">
+
+<br>
+
+<button onclick="ajout('7')">7</button>
+<button onclick="ajout('8')">8</button>
+<button onclick="ajout('9')">9</button>
+<button onclick="ajout('/')">÷</button>
+
+<br>
+
+<button onclick="ajout('4')">4</button>
+<button onclick="ajout('5')">5</button>
+<button onclick="ajout('6')">6</button>
+<button onclick="ajout('*')">×</button>
+
+<br>
+
+<button onclick="ajout('1')">1</button>
+<button onclick="ajout('2')">2</button>
+<button onclick="ajout('3')">3</button>
+<button onclick="ajout('-')">-</button>
+
+<br>
+
+<button onclick="ajout('0')">0</button>
+<button onclick="effacer()">C</button>
+<button onclick="valiny()">=</button>
+<button onclick="ajout('+')">+</button>
+
+<script>
+
+function ajout(x){
+document.getElementById("ecran").value += x;
+}
+
+function effacer(){#
+
+document.getElementById("ecran").value="";
+}
+
+function valiny(){
+var v=document.getElementById("ecran").value;
+document.getElementById("ecran").value=eval(v);
+}
+
+</script>
+
+</body>
+</html>
